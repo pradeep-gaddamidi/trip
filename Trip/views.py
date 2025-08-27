@@ -1,4 +1,5 @@
 from django.shortcuts import render
 
-def index(request):
-    return render(request, 'index.html')
+"""
+This file is now empty. The index view has been moved to tripapp/views.py.
+"""
